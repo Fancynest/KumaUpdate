@@ -2,19 +2,14 @@
 
 Welcome to the **KumaUpdate** repository! 🚀
 
-This repository is strictly dedicated to hosting the latest release files and version configurations for **[KumaFlow](https://github.com/Fancynest/KumaFlow)**. It acts as the central update hub to provide over-the-air (OTA) updates and seamless downloads for all users.
-
-## 📦 What's inside?
-
-- `version.json` - The master configuration file that the KumaFlow app checks to detect if a new version is available.
-- `*.apk` - The release bundles (Android application packages) for installation.
+This repository is strictly dedicated to hosting the `.apk` files for minor updates and patches of **[KumaFlow](https://github.com/Fancynest/KumaFlow)**. It acts as a storage bucket for OTA (Over-The-Air) update downloads.
 
 ## ⚙️ How it works
-1. The **KumaFlow** app periodically fetches the `version.json` file from this public repository.
-2. It compares the current installed version with the `versionCode` in the JSON file.
-3. If an update is detected, the app automatically prompts the user to download the latest `.apk` securely.
+1. The **KumaFlow** app checks for updates via the `version.json` file hosted in the main release repository (`kumaflow-releases`).
+2. Inside that `version.json`, the `downloadUrl` points directly to the latest `.apk` file uploaded in **this** repository.
+3. The app downloads the APK from here and prompts the user to install the patch seamlessly.
 
-*Note: This repository does not contain any of the KumaFlow application source code.*
+*Note: This repository does not contain any application source code or version configurations, only the raw APK files.*
 
 ---
 *Built with ❤️ for KumaFlow.*
